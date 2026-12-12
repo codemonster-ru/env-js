@@ -31,3 +31,6 @@ jobs:
 
             - name: Run tests
               run: npm test
+
+            - name: Verify packed entry points
+              run: npm run test:dist

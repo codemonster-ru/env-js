@@ -11,6 +11,7 @@ From the repository root, run the development checks before opening a pull reque
 npm ci
 npm test
 npm run build
+npm run test:dist
 ```
 
 Follow the [CodeMonster commit style](https://github.com/codemonster-ru/.github/blob/main/COMMIT_STYLE.md).
