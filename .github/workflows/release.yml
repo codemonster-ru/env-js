@@ -47,6 +47,9 @@ jobs:
             - name: Build package
               run: npm run build
 
+            - name: Verify packed entry points
+              run: npm run test:dist
+
             - name: Extract changelog entry
               run: |
                   VERSION=${GITHUB_REF_NAME#v}
